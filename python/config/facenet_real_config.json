@@ -1,0 +1,11 @@
+{
+  "input_size": 160,
+  "embedding_size": 512,
+  "threshold": 1.2000000000000008,
+  "persons": [
+    "Flo",
+    "JC",
+    "Smain",
+    "Yassine"
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Face Access</string>
+    <string name="app_title">🔐 Face Access</string>
+    <string name="app_subtitle">Système de contrôle d\'accès biométrique</string>
+    
+    <string name="btn_verify">VÉRIFIER L\'ACCÈS</string>
+    
+    <string name="result_waiting">Placez votre visage dans le cadre\npuis appuyez sur le bouton</string>
+    <string name="result_analyzing">Analyse en cours...</string>
+    <string name="result_granted">✅ ACCÈS AUTORISÉ</string>
+    <string name="result_denied">❌ ACCÈS REFUSÉ</string>
+    <string name="result_no_face">Aucun visage détecté</string>
+    <string name="result_error">Erreur de traitement</string>
+    
+    <string name="instructions">Centrez votre visage dans l\'ovale</string>
+    
+    <string name="permission_camera">Permission caméra requise pour le fonctionnement de l\'application</string>
+</resources>

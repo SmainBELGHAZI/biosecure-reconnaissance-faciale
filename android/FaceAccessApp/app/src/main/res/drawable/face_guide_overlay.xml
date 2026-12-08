@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Ovale guide pour le visage -->
+    <path
+        android:pathData="M100,30
+                         C60,30 35,70 35,100
+                         C35,140 60,170 100,170
+                         C140,170 165,140 165,100
+                         C165,70 140,30 100,30Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"/>
+    
+    <!-- Coins indicateurs -->
+    <!-- Coin haut gauche -->
+    <path
+        android:pathData="M50,50 L50,35 L65,35"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    
+    <!-- Coin haut droit -->
+    <path
+        android:pathData="M150,50 L150,35 L135,35"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    
+    <!-- Coin bas gauche -->
+    <path
+        android:pathData="M50,150 L50,165 L65,165"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    
+    <!-- Coin bas droit -->
+    <path
+        android:pathData="M150,150 L150,165 L135,165"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+
+</vector>

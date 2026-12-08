@@ -1,0 +1,16 @@
+{
+  "model": "facenet_real_dynamic.tflite",
+  "input_size": 160,
+  "embedding_size": 512,
+  "threshold": 1.3400000000000007,
+  "persons": [
+    "Flo",
+    "JC",
+    "Smain",
+    "Yassine"
+  ],
+  "stats": {
+    "admis_accept_rate": 1.0,
+    "unknown_reject_rate": 0.0
+  }
+}

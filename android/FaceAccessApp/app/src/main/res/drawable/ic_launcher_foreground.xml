@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Icône de visage/cadenas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24
+                         C40,24 30,36 30,50
+                         C30,66 40,80 54,80
+                         C68,80 78,66 78,50
+                         C78,36 68,24 54,24Z
+                         M54,28
+                         C65,28 74,38 74,50
+                         C74,64 65,76 54,76
+                         C43,76 34,64 34,50
+                         C34,38 43,28 54,28Z"/>
+    
+    <!-- Cadenas -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,56
+                         C50,56 47,59 47,63
+                         L47,68
+                         C47,72 50,75 54,75
+                         C58,75 61,72 61,68
+                         L61,63
+                         C61,59 58,56 54,56Z"/>
+    
+    <!-- Check -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M48,63 L52,67 L60,59"
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+</vector>
